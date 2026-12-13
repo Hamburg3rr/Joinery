@@ -13,7 +13,7 @@
 |---|---|
 | 主站（GitHub Pages） | https://wh20080518.github.io/Joinery/ |
 | 备用镜像（Cloudflare Pages） | https://bluefantasy.pages.dev |
-| 源代码仓库 | https://github.com/WH20080518/Joinery |
+| 源代码仓库 | https://github.com/Hamburger3rr/Joinery |
 
 评审期内两个链接都需要保持可访问。
 

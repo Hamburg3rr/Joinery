@@ -4,7 +4,7 @@
 
 ## 0. 当前状态（2026-11-19）
 
-- 仓库：[`WH20080518/Joinery`](https://github.com/WH20080518/Joinery)（原名 BlueFantasy，11-19 改名）
+- 仓库：[`Hamburger3rr/Joinery`](https://github.com/Hamburger3rr/Joinery)（原名 BlueFantasy，11-19 改名）
 - 主站：<https://wh20080518.github.io/Joinery/> ｜ 镜像：<https://bluefantasy.pages.dev>
 - 两份 Word 底稿见 [`20-submission-materials.md`](20-submission-materials.md)；`.docx` 按 `.gitignore` 不入库，需本地导出
 - 代码侧回归（2D 动效、无 WebGL2 降级、开场/进站、控制台）已全绿；模型预算 38,678 面 / 2.32 MB 通过
