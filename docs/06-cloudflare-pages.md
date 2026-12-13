@@ -13,7 +13,7 @@
 
 1. 登录 Cloudflare Dashboard
 2. 左侧 **Workers & Pages** → **Create** → **Pages** → **Connect to Git**
-3. 选择 GitHub 仓库 `Hamburger3rr/BlueFantasy`
+3. 选择 GitHub 仓库 `Hamburg3rr/BlueFantasy`
 4. 构建设置：
    - Framework preset：`Vite`
    - Build command：`npm run build`
